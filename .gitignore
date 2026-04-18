@@ -1,0 +1,8 @@
+baseline/_book/
+baseline/_bookdown_files/
+baseline/resdoc_files/
+baseline/*.log
+baseline/*.knit.md
+baseline/*.Rproj.user
+baseline/.here
+.DS_Store
